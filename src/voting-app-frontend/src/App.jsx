@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { voting_app_backend } from 'declarations/voting-app-backend';
 
 function App() {
